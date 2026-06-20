@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+data/*
+!data/sample/
+!data/sample/.gitkeep
+*.faiss
+*.index
+.DS_Store

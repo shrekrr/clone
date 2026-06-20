@@ -1,0 +1,17 @@
+# Core ML / retrieval
+faiss-cpu>=1.7.4
+sentence-transformers>=2.6.0
+numpy>=1.24.0
+
+# Gemini / Google AI
+google-generativeai>=0.5.0
+
+# Utilities
+python-dotenv>=1.0.0
+tabulate>=0.9.0
+
+# Already in stdlib but pinned for reproducibility
+# (no extras needed for regex, json, dataclasses, pathlib)
+
+# Testing
+pytest>=8.0.0
